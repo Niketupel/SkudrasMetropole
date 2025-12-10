@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="lv">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Christmas Factory. Out of the box!</title>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Christmas Factory. Out of the box!</h1>
+<div id="container">
+  <div id="focus-square"></div>
+  <video id="video" autoplay playsinline></video>
+  <img id="initial-image" src="https://i.imgur.com/JfL1IiI.jpeg" alt="Sākuma fons">
+  <img id="overlay-face" src="https://i.imgur.com/EnaceFR.png" alt="Face Overlay">
+  <canvas id="scan-canvas"></canvas>
+</div>
+
+<div class="buttons">
+  <button id="start-camera">Atvērt kameru</button>
+  <button id="capture" disabled>Veikt fotofiksāciju</button>
+  <button id="start-scan" disabled>Uzzināt prognozi</button>
+</div>
+<div id="reading-box"></div>
+
+<script src="script.js"></script>
+</body>
+</html>

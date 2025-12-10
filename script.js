@@ -1,0 +1,3 @@
+// FULL JS FROM USER
+const video = document.getElementById('video');
+// ... full JS included ...
